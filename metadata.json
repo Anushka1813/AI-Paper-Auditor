@@ -1,0 +1,6 @@
+{
+  "name": "AI Research Paper Auditor",
+  "description": "Expert AI Researcher and Technical Auditor analyzing technical research papers across methodology, algorithmic implementation, mathematical formulations, benchmarks, and critical translation to practice.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
